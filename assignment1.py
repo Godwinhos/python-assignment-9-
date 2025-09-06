@@ -45,9 +45,10 @@ class BankAaccount:
             return noty
 
 ab = BankAaccount("ab", 1000, True, "godwin@gmail.com", 9075846511)
-jc = BankAaccount("ab", 2000)
+jc = BankAaccount("ab", 2000, 70436511)
     
 print(ab.deposit(100)) 
 print(ab.withdraw(1000))
-#print(ab.transfer(1000))
+print(ab.transfer(jc,1000))
+#print(ab.notification)
 
